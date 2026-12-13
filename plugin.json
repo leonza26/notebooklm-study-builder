@@ -1,0 +1,7 @@
+{
+  "name": "notebooklm-study-builder",
+  "displayName": "NotebookLM Study Builder",
+  "version": "1.0.0",
+  "description": "Generate project-grounded, video-ready Markdown study materials optimized for Google NotebookLM Video & Audio Overviews, with optional Google Docs/Drive sync.",
+  "repository": "https://github.com/leonza26/notebooklm-study-builder"
+}
